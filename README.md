@@ -1,4 +1,3 @@
-## Hi there 👋
 <p align="center">
   <img src="./header.png" alt="My Profile Banner" width="100%">
 </p>
